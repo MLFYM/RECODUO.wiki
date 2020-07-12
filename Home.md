@@ -6,7 +6,7 @@
 
 ## Plans
 
-- [기획제안서 | AIhub의 K-FACE 데이터 신청서](----)
+- [기획제안서 | AIhub의 K-FACE 데이터 신청서](https://docs.google.com/document/d/1y8NRrTdTMb1Fd8fTSYI9nTxsFX0oAWJ7IEJWWSZh9Fc/edit?usp=sharing)
 - [일정계획표](----)
 - [Open CV 기술검토 자료](----)
 
