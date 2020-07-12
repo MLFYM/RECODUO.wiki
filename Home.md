@@ -42,7 +42,7 @@
 
 - 시연 영상
 - 발표자료
-- 최종보고서
+- [최종보고서](https://docs.google.com/document/d/10db44SoWi4kq3RwGVQv8VfmLgTn3HOCwciN_AvQHRkg/edit?usp=sharing)
 
 ## Meeting Logs
 
