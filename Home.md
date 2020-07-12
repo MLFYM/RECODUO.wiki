@@ -41,7 +41,7 @@
 ## Results
 
 - 시연 영상
-- 발표자료
+- [발표자료](https://drive.google.com/file/d/11ZtXoEQgjOw4jGuIWMZKnXIshFqJnpUn/view?usp=sharing)
 - [최종보고서](https://docs.google.com/document/d/10db44SoWi4kq3RwGVQv8VfmLgTn3HOCwciN_AvQHRkg/edit?usp=sharing)
 
 ## Meeting Logs
