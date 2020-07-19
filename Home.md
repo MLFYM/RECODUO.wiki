@@ -22,7 +22,7 @@
 
 - CNN 모델링 | 실험결과 와 과정
 - dlib | 실험결과 와 과정
-- CNN Architectures 기술검토 자료
+- [CNN Architectures 기술검토 자료](https://github.com/jglee087/AI-ImageCourse/blob/master/FinalProject/Documents/CNN_Architecture.md#0-ilsvrc)
 
 ### (3) 추천 시스템 개발 과정
 
