@@ -15,7 +15,7 @@
 ### (1) 데이터 수집 및 전처리 과정
 
 - [데이터 수집 | Aihub의 K-FACE, FFHQ-datasets](https://github.com/MLFYM/RECODUO/blob/master/technical_blog/02_%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%88%98%EC%A7%91%20%EB%B0%8F%20%EC%A0%84%EC%B2%98%EB%A6%AC/01_%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%88%98%EC%A7%91.md#inbox_tray%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%88%98%EC%A7%91)
-- 감정 분류 방법 | With 참고논문 해설
+- [감정 분류 방법 | With 참고논문 해설](https://github.com/MLFYM/RECODUO/blob/master/technical_blog/02_%EB%8D%B0%EC%9D%B4%ED%84%B0%20%EC%88%98%EC%A7%91%20%EB%B0%8F%20%EC%A0%84%EC%B2%98%EB%A6%AC/02_%EA%B0%90%EC%A0%95%20%EB%B6%84%EB%A5%98%20%EB%B0%8F%20%EB%9D%BC%EB%B2%A8%EB%A7%81.md#label%EA%B0%90%EC%A0%95-class-%EC%84%A4%EC%A0%95-%EB%B0%8F-%EB%9D%BC%EB%B2%A8%EB%A7%81)
 - 데이터 전처리 과정 | Open CV, dlib
 
 ### (2) 모델 최적화 과정
