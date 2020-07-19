@@ -40,7 +40,7 @@
 
 ## Results
 
-- [시연 영상](https://github.com/MLFYM/RECODUO/blob/master/technical_blog/04_%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C/RecommendationSystem.md#recommender-system)
+- [시연 영상](https://github.com/MLFYM/RECODUO#2-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%8B%9C%EC%97%B0-%EC%98%81%EC%83%81)
 - [발표자료](https://drive.google.com/file/d/11ZtXoEQgjOw4jGuIWMZKnXIshFqJnpUn/view?usp=sharing)
 - [최종보고서](https://docs.google.com/document/d/10db44SoWi4kq3RwGVQv8VfmLgTn3HOCwciN_AvQHRkg/edit?usp=sharing)
 
