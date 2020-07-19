@@ -59,19 +59,19 @@
 
 |    date    | link  | 
 | :--------: | :---: | 
-| 2020.03.09 |       | 
-| 2020.03.23 |       | 
-| 2020.03.31 |       | 
-| 2020.04.06 |       | 
-| 2020.04.21 |       | 
-| 2020.04.28 |       | 
-| 2020.05.01 |       | 
-| 2020.05.07 |       | 
-| 2020.05.15 |       | 
-| 2020.05.18 |       | 
-| 2020.05.28 |       | 
-| 2020.06.09 |       | 
-| 2020.06.18 |       | 
+| 2020.03.09 | :fire:[link](https://github.com/WinterBlue16/MulticampusAI_FinalProject/blob/master/Meeting%20log/2020.03.09%20Meeting%20Log.md#20200309-%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%ED%9A%8C%EC%9D%98%EB%A1%9D) | 
+| 2020.03.23 | :fire:[link](https://github.com/WinterBlue16/MulticampusAI_FinalProject/blob/master/Meeting%20log/2020.03.23%20Meeting%20Log.md#200323-%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-log) | 
+| 2020.03.31 | :fire:[link](https://github.com/WinterBlue16/MulticampusAI_FinalProject/blob/master/Meeting%20log/2020.03.31%20Meeting%20Log.md#200331-%ED%8C%80-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-log) | 
+| 2020.04.06 | :fire:[link]() | 
+| 2020.04.21 | :fire:[link]() | 
+| 2020.04.28 | :fire:[link]() | 
+| 2020.05.01 | :fire:[link]() | 
+| 2020.05.07 | :fire:[link]() | 
+| 2020.05.15 | :fire:[link]() | 
+| 2020.05.18 | :fire:[link]() | 
+| 2020.05.28 | :fire:[link]() | 
+| 2020.06.09 | :fire:[link]() | 
+| 2020.06.18 | :fire:[link]() | 
 
 
 
