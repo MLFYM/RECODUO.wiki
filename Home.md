@@ -26,7 +26,7 @@
 
 ### (3) 추천 시스템 개발 과정
 
-- 추천 시스템 기술검토 자료
+- [추천 시스템 기술검토 자료](https://github.com/MLFYM/RECODUO/blob/master/technical_blog/04_%EC%B6%94%EC%B2%9C%EC%8B%9C%EC%8A%A4%ED%85%9C/RecommendationSystem.md#recommender-system)
 - 활용 과정
 
 ### (4) 웹 개발
