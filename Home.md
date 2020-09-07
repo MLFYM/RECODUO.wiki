@@ -51,7 +51,7 @@
 | Week  | link |
 | :---: | :--: |
 | 1주차 |  [주간보고서](https://docs.google.com/presentation/d/1d4Q38EKM5ZK-xMyz-YJ3kpypbwOisCqEwwQ_srRgQxw/edit?usp=sharing)  |
-| 2주차 |  [주간보고서]()  |
+| 2주차 |  [주간보고서](https://docs.google.com/presentation/d/1Pm3VIZK_jXp1ABIS6xS3Q110hspsmL9EeklV1EEFc2k/edit?usp=sharing)  |
 | 3주차 |  [주간보고서]()  |
 | 4주차 |  [주간보고서]()  | 
 
