@@ -20,8 +20,8 @@
 
 ### (2) 모델 최적화 과정
 
-- CNN 모델링 | 실험결과 와 과정
-- dlib | 실험결과 와 과정
+- [CNN 모델링 | 실험결과 와 과정](---)
+- [dlib | 실험결과 와 과정](---)
 - [CNN Architectures 기술검토 자료](https://github.com/jglee087/AI-ImageCourse/blob/master/FinalProject/Documents/CNN_Architecture.md#0-ilsvrc)
 
 ### (3) 추천 시스템 개발 과정
@@ -31,12 +31,12 @@
 
 ### (4) 웹 개발
 
-- 화면계획서
-- 웹 관련 기술 구현 과정
+- [화면계획서](---)
+- [웹 관련 기술 구현 과정](---)
 
 ### (5) 웹 배포
 
-- 웹 배포 환경 선정과 구현 과정
+- [웹 배포 환경 선정과 구현 과정](---)
 
 ## Results
 
