@@ -46,14 +46,14 @@
 
 ## Meeting Logs
 
-### (1) 주간 결과 보고
+### (1) 주간 보고 결과
 
-| Week  | 회의 | 비고 |
-| :---: | :--: | :--: |
-| 1주차 |  -   |  -   |
-| 2주차 |  -   |  -   |
-| 3주차 |  -   |  -   |
-| 4주차 |  -   |  -   |
+| Week  | link |
+| :---: | :--: |
+| 1주차 |  [주간보고서](https://docs.google.com/presentation/d/1d4Q38EKM5ZK-xMyz-YJ3kpypbwOisCqEwwQ_srRgQxw/edit?usp=sharing)  |
+| 2주차 |  [주간보고서]()  |
+| 3주차 |  [주간보고서]()  |
+| 4주차 |  [주간보고서]()  | 
 
 ### (2) Daily Scrum & Meeting Logs
 
