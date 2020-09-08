@@ -20,7 +20,7 @@
 
 ### (2) 모델 최적화 과정
 
-- [CNN 모델링 | 실험결과 와 과정](---)
+- [CNN 모델링 | 실험결과 와 과정](https://github.com/WinterBlue16/MulticampusAI_FinalProject/blob/master/wiki_CNN%20%EB%AA%A8%EB%8D%B8%EB%A7%81.md#hourglass_flowing_sand%EB%AA%A8%EB%8D%B8%EB%A7%81)
 - [dlib | 실험결과 와 과정](---)
 - [CNN Architectures 기술검토 자료](https://github.com/jglee087/AI-ImageCourse/blob/master/FinalProject/Documents/CNN_Architecture.md#0-ilsvrc)
 
@@ -32,7 +32,7 @@
 ### (4) 웹 개발
 
 - [화면계획서](---)
-- [웹 관련 기술 구현 과정](---)
+- [웹 관련 기술 구현 과정](https://github.com/WinterBlue16/MulticampusAI_FinalProject/blob/master/wiki_%EC%9B%B9%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EA%B0%9C%EB%B0%9C.md#wrench%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C)
 
 ### (5) 웹 배포
 
