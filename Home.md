@@ -31,7 +31,7 @@
 
 ### (4) 웹 개발
 
-- [화면계획서](---)
+- [화면계획서](https://ovenapp.io/project/odeRzGu7aRC9rHH1lafq2Ccf786YxWt5#7hIOs)
 - [웹 관련 기술 구현 과정](https://github.com/WinterBlue16/MulticampusAI_FinalProject/blob/master/wiki_%EC%9B%B9%20%EC%84%9C%EB%B9%84%EC%8A%A4%20%EA%B0%9C%EB%B0%9C.md#wrench%EC%9B%B9-%EC%84%9C%EB%B9%84%EC%8A%A4-%EA%B0%9C%EB%B0%9C)
 
 ### (5) 웹 배포
